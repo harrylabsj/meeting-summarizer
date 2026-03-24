@@ -1,0 +1,27 @@
+{
+  "meeting_date": "2026-03-25",
+  "topic": "项目评审",
+  "participants": "未指定",
+  "discussion_points": [
+    "进度延迟原因",
+    "资源需求",
+    "下阶段计划"
+  ],
+  "decisions": [
+    "延期两周",
+    "增加2人"
+  ],
+  "action_items": [
+    {
+      "task": "更新计划",
+      "owner": "张三",
+      "status": "pending"
+    },
+    {
+      "task": "申请资源",
+      "owner": "李四",
+      "status": "pending"
+    }
+  ],
+  "generated_at": "2026-03-25T06:51:38.439040"
+}
