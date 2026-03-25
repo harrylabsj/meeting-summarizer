@@ -1,0 +1,27 @@
+{
+  "meeting_date": "2026-03-25",
+  "topic": "周例会",
+  "participants": "张三,李四",
+  "discussion_points": [
+    "1.上周工作回顾",
+    "2.本周计划",
+    "3.问题反馈"
+  ],
+  "decisions": [
+    "1.按时完成",
+    "2.加强沟通"
+  ],
+  "action_items": [
+    {
+      "task": "1.文档整理",
+      "owner": "王五",
+      "status": "pending"
+    },
+    {
+      "task": "2.进度跟踪",
+      "owner": "赵六",
+      "status": "pending"
+    }
+  ],
+  "generated_at": "2026-03-25T07:41:30.767162"
+}

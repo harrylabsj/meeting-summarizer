@@ -1,0 +1,27 @@
+{
+  "meeting_date": "2026-03-25",
+  "topic": "项目评审",
+  "participants": "未指定",
+  "discussion_points": [
+    "1.进度正常",
+    "2.质量问题",
+    "3.资源不足"
+  ],
+  "decisions": [
+    "1.按期交付",
+    "2.加强测试"
+  ],
+  "action_items": [
+    {
+      "task": "1.优化代码",
+      "owner": "张三",
+      "status": "pending"
+    },
+    {
+      "task": "2.补充测试",
+      "owner": "李四",
+      "status": "pending"
+    }
+  ],
+  "generated_at": "2026-03-25T07:41:26.129874"
+}
